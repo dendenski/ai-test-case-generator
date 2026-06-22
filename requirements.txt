@@ -1,0 +1,8 @@
+treamlit
+ollama
+openai
+python-dotenv
+pandas
+pydantic
+requests
+pytest
